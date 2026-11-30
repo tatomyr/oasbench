@@ -6,10 +6,10 @@
   ╚████╔╝ ██║  ██║╚██████╗╚██████╔╝╚██████╔╝██║ ╚═╝ ██║ 《《─═─═──* · · ˙
    ╚═══╝  ╚═╝  ╚═╝ ╚═════╝ ╚═════╝  ╚═════╝ ╚═╝     ╚═╝ 《───═─═─· ··* ˙˙ ˙
 
- version: 0.41.0 | compiled: Sat, 14 Nov 2026 12:46:28 UTC
+ version: 0.43.0 | compiled: Wed, 25 Nov 2026 14:58:34 UTC
  https://quobix.com/vacuum/ | https://github.com/daveshanley/vacuum
 
- vacuuming file 'openapi/aws-ec2.yaml' against 55 rules: https://quobix.com/vacuum/rulesets/recommended
+ vacuuming file 'openapi/aws-ec2.yaml' against 58 rules: https://quobix.com/vacuum/rulesets/recommended
 
  category              ✗ errors      ▲ warnings    ● info                                                  
  ────────────────────  ────────────  ────────────  ────────────────────────────────────────────────────────

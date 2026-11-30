@@ -1,19 +1,19 @@
 
 <--- Last few GCs --->
 
-[4970:0x1fac2000]    45812 ms: Scavenge 4055.1 (4075.5) -> 4041.0 (4108.3) MB, pooled: 0 MB, 3.79 / 0.00 ms  (average mu = 0.255, current mu = 0.198) allocation failure; 
-[4970:0x1fac2000]    47248 ms: Mark-Compact (reduce) 4041.4 (4108.5) -> 4040.1 (4045.3) MB, pooled: 0 MB, 1402.84 / 0.00 ms  (+ 27.1 ms in 7 steps since start of marking, biggest step 5.0 ms, walltime since start of marking 1435 ms) (average mu = 0.226, c
+[4855:0x2d3bc000]    45546 ms: Scavenge 4054.9 (4075.3) -> 4040.6 (4108.8) MB, pooled: 0 MB, 3.87 / 0.00 ms  (average mu = 0.294, current mu = 0.248) allocation failure; 
+[4855:0x2d3bc000]    46820 ms: Mark-Compact (reduce) 4041.2 (4109.0) -> 4039.7 (4045.5) MB, pooled: 0 MB, 1244.55 / 0.00 ms  (+ 25.0 ms in 9 steps since start of marking, biggest step 5.0 ms, walltime since start of marking 1274 ms) (average mu = 0.265, c
 FATAL ERROR: Ineffective mark-compacts near heap limit Allocation failed - JavaScript heap out of memory
 ----- Native stack trace -----
 
- 1: 0x942e80  [node]
- 2: 0x75f71e node::OOMErrorHandler(char const*, v8::OOMDetails const&) [node]
- 3: 0xc9a1e0  [node]
- 4: 0xc9a2cf  [node]
- 5: 0xf3e5a5  [node]
- 6: 0xf3e5d2  [node]
- 7: 0xf3e8ca  [node]
- 8: 0xf4f5ca  [node]
- 9: 0xf53970  [node]
-10: 0x19f1e81  [node]
+ 1: 0x9434f0  [node]
+ 2: 0x75f7fa node::OOMErrorHandler(char const*, v8::OOMDetails const&) [node]
+ 3: 0xc9ba10  [node]
+ 4: 0xc9baff  [node]
+ 5: 0xf3fdd5  [node]
+ 6: 0xf3fe02  [node]
+ 7: 0xf400fa  [node]
+ 8: 0xf50dfa  [node]
+ 9: 0xf551a0  [node]
+10: 0x19f36b1  [node]
 exit 134

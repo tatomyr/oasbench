@@ -1,10 +1,10 @@
-scripts/bench.sh: line 11:  4691 Aborted                    (core dumped) timeout -s KILL $TIMEOUT_SECONDS "$@" $file > $output 2>&1
-63.581
-scripts/bench.sh: line 11:  4744 Aborted                    (core dumped) timeout -s KILL $TIMEOUT_SECONDS "$@" $file > $output 2>&1
-62.698
-scripts/bench.sh: line 11:  4838 Aborted                    (core dumped) timeout -s KILL $TIMEOUT_SECONDS "$@" $file > $output 2>&1
-64.062
-scripts/bench.sh: line 11:  4968 Aborted                    (core dumped) timeout -s KILL $TIMEOUT_SECONDS "$@" $file > $output 2>&1
-63.130
-scripts/bench.sh: line 11:  5029 Aborted                    (core dumped) timeout -s KILL $TIMEOUT_SECONDS "$@" $file > $output 2>&1
-63.662
+scripts/bench.sh: line 11:  4568 Aborted                    (core dumped) timeout -s KILL $TIMEOUT_SECONDS "$@" $file > $output 2>&1
+67.350
+scripts/bench.sh: line 11:  4627 Aborted                    (core dumped) timeout -s KILL $TIMEOUT_SECONDS "$@" $file > $output 2>&1
+67.122
+scripts/bench.sh: line 11:  4790 Aborted                    (core dumped) timeout -s KILL $TIMEOUT_SECONDS "$@" $file > $output 2>&1
+65.365
+scripts/bench.sh: line 11:  4853 Aborted                    (core dumped) timeout -s KILL $TIMEOUT_SECONDS "$@" $file > $output 2>&1
+64.966
+scripts/bench.sh: line 11:  4907 Aborted                    (core dumped) timeout -s KILL $TIMEOUT_SECONDS "$@" $file > $output 2>&1
+65.447
