@@ -14,18 +14,18 @@
  category              ✗ errors      ▲ warnings    ● info                                                  
  ────────────────────  ────────────  ────────────  ────────────────────────────────────────────────────────
  Operations            2             113           0                                                       
- Schemas               2             23,608        88                                                      
- Descriptions          0             1,355         10,863                                                  
- Examples              0             1,209         0                                                       
+ Schemas               2             23,852        88                                                      
+ Descriptions          0             1,355         11,603                                                  
+ Examples              0             1,366         0                                                       
  ────────────────────  ────────────  ────────────  ────────────────────────────────────────────────────────
- total                 4             26,285        10,951                                                  
+ total                 4             26,686        11,691                                                  
 
  rule                                      violations    quality impact                                    
  ────────────────────────────────────────  ────────────  ──────────────────────────────────────────────────
- camel-case-properties                     23,219        ██████████████████████████████████████████████████
- description-duplication                   10,863        ███████████████████████                           
+ camel-case-properties                     23,463        ██████████████████████████████████████████████████
+ description-duplication                   11,603        ████████████████████████                          
+ oas3-missing-example                      1,092         ██                                                
  component-description                     957           ██                                                
- oas3-missing-example                      935           ██                                                
  operation-description                     347                                                             
  oas3-unused-component                     303                                                             
  oas3-valid-schema-example                 274                                                             
@@ -33,14 +33,14 @@
  paths-kebab-case                          86                                                              
  nullable-enum-contains-null               74                                                              
  ────────────────────────────────────────  ────────────  ──────────────────────────────────────────────────
- total                                     37,240      
+ total                                     38,381      
  ... and 6 more rules
 
  --> use the <dashboard> command to be able to navigate results interactively <--
 
  | Quality Score: 10/100 [🥵]
 
- | ✗ Failed with 4 errors, 26,285 warnings and 10,951 informs.
+ | ✗ Failed with 4 errors, 26,686 warnings and 11,691 informs.
 
  use --debug if you want to enable developer logging
 
