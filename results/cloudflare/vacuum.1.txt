@@ -16,15 +16,15 @@
  Operations            0             826           0                                                       
  Tags                  0             3,973         0                                                       
  Schemas               337           13,259        25                                                      
- Descriptions          0             10,868        23,684                                                  
+ Descriptions          0             10,868        23,685                                                  
  Security              4             0             0                                                       
  Examples              0             14,660        0                                                       
  ────────────────────  ────────────  ────────────  ────────────────────────────────────────────────────────
- total                 341           43,586        23,709                                                  
+ total                 341           43,586        23,710                                                  
 
  rule                                      violations    quality impact                                    
  ────────────────────────────────────────  ────────────  ──────────────────────────────────────────────────
- description-duplication                   23,684        ██████████████████████████████████████████████████
+ description-duplication                   23,685        ██████████████████████████████████████████████████
  camel-case-properties                     12,718        ██████████████████████████                        
  oas3-missing-example                      12,408        ██████████████████████████                        
  oas3-parameter-description                5,694         ████████████                                      
@@ -35,14 +35,14 @@
  paths-kebab-case                          750           █                                                 
  no-unnecessary-combinator                 369                                                             
  ────────────────────────────────────────  ────────────  ──────────────────────────────────────────────────
- total                                     67,636      
+ total                                     67,637      
  ... and 11 more rules
 
  --> use the <dashboard> command to be able to navigate results interactively <--
 
  | Quality Score: 10/100 [🥵]
 
- | ✗ Failed with 341 errors, 43,586 warnings and 23,709 informs.
+ | ✗ Failed with 341 errors, 43,586 warnings and 23,710 informs.
 
  use --debug if you want to enable developer logging
 
