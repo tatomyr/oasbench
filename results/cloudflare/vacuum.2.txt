@@ -14,35 +14,35 @@
  category              ✗ errors      ▲ warnings    ● info                                                  
  ────────────────────  ────────────  ────────────  ────────────────────────────────────────────────────────
  Operations            0             829           0                                                       
- Tags                  0             4,003         0                                                       
- Schemas               337           13,352        25                                                      
- Descriptions          0             10,915        24,047                                                  
+ Tags                  0             4,004         0                                                       
+ Schemas               224           13,471        25                                                      
+ Descriptions          0             10,921        24,138                                                  
  Security              4             0             0                                                       
- Examples              0             14,815        0                                                       
+ Examples              0             14,828        0                                                       
  ────────────────────  ────────────  ────────────  ────────────────────────────────────────────────────────
- total                 341           43,914        24,072                                                  
+ total                 228           44,053        24,163                                                  
 
  rule                                      violations    quality impact                                    
  ────────────────────────────────────────  ────────────  ──────────────────────────────────────────────────
- description-duplication                   24,047        ██████████████████████████████████████████████████
- camel-case-properties                     12,810        ██████████████████████████                        
- oas3-missing-example                      12,522        ██████████████████████████                        
+ description-duplication                   24,138        ██████████████████████████████████████████████████
+ camel-case-properties                     12,929        ██████████████████████████                        
+ oas3-missing-example                      12,537        █████████████████████████                         
  oas3-parameter-description                5,704         ███████████                                       
- operation-tag-defined                     4,003         ████████                                          
- component-description                     3,917         ████████                                          
- oas3-valid-schema-example                 2,293         ████                                              
- operation-description                     1,294         ██                                                
+ operation-tag-defined                     4,004         ████████                                          
+ component-description                     3,922         ████████                                          
+ oas3-valid-schema-example                 2,291         ████                                              
+ operation-description                     1,295         ██                                                
  paths-kebab-case                          753           █                                                 
  no-unnecessary-combinator                 369                                                             
  ────────────────────────────────────────  ────────────  ──────────────────────────────────────────────────
- total                                     68,327      
+ total                                     68,444      
  ... and 11 more rules
 
  --> use the <dashboard> command to be able to navigate results interactively <--
 
  | Quality Score: 10/100 [🥵]
 
- | ✗ Failed with 341 errors, 43,914 warnings and 24,072 informs.
+ | ✗ Failed with 228 errors, 44,053 warnings and 24,163 informs.
 
  use --debug if you want to enable developer logging
 

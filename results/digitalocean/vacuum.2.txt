@@ -14,35 +14,35 @@
  category              ✗ errors      ▲ warnings    ● info                                                  
  ────────────────────  ────────────  ────────────  ────────────────────────────────────────────────────────
  Contract Information  1             0             0                                                       
- Operations            0             216           0                                                       
- Schemas               13            3,132         5                                                       
+ Operations            0             217           0                                                       
+ Schemas               13            3,167         5                                                       
  Validation            4             0             0                                                       
- Descriptions          0             1,060         1,337                                                   
- Examples              0             544           0                                                       
+ Descriptions          0             1,065         1,336                                                   
+ Examples              0             547           0                                                       
  ────────────────────  ────────────  ────────────  ────────────────────────────────────────────────────────
- total                 18            4,952         1,342                                                   
+ total                 18            4,996         1,341                                                   
 
  rule                                      violations    quality impact                                    
  ────────────────────────────────────────  ────────────  ──────────────────────────────────────────────────
- camel-case-properties                     3,084         ██████████████████████████████████████████████████
- description-duplication                   1,337         █████████████████████                             
- component-description                     754           ████████████                                      
- oas3-missing-example                      539           ████████                                          
- operation-description                     303           ████                                              
- paths-kebab-case                          195           ███                                               
+ camel-case-properties                     3,119         ██████████████████████████████████████████████████
+ description-duplication                   1,336         █████████████████████                             
+ component-description                     753           ████████████                                      
+ oas3-missing-example                      542           ████████                                          
+ operation-description                     309           ████                                              
+ paths-kebab-case                          196           ███                                               
  no-unnecessary-combinator                 32                                                              
  oas-schema-check                          13                                                              
  no-request-body                           11                                                              
  nullable-enum-contains-null               10                                                              
  ────────────────────────────────────────  ────────────  ──────────────────────────────────────────────────
- total                                     6,312       
+ total                                     6,355       
  ... and 9 more rules
 
  --> use the <dashboard> command to be able to navigate results interactively <--
 
  | Quality Score: 10/100 [🥵]
 
- | ✗ Failed with 18 errors, 4,952 warnings and 1,342 informs.
+ | ✗ Failed with 18 errors, 4,996 warnings and 1,341 informs.
 
  use --debug if you want to enable developer logging
 

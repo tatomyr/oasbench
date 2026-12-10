@@ -1,1 +1,1 @@
-Intel(R) Xeon(R) 6975P-C, 4 cores, 15 GB RAM, Linux 7.0.0-1018-aws, Node v24.22.3
+Intel(R) Xeon(R) 6973P-C, 4 cores, 15 GB RAM, Linux 7.0.0-1020-azure, Node v24.22.3
