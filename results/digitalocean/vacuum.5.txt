@@ -15,34 +15,34 @@
  ────────────────────  ────────────  ────────────  ────────────────────────────────────────────────────────
  Contract Information  1             0             0                                                       
  Operations            0             217           0                                                       
- Schemas               13            3,167         5                                                       
+ Schemas               13            3,238         5                                                       
  Validation            4             0             0                                                       
- Descriptions          0             1,065         1,336                                                   
- Examples              0             547           0                                                       
+ Descriptions          0             1,071         1,344                                                   
+ Examples              0             554           0                                                       
  ────────────────────  ────────────  ────────────  ────────────────────────────────────────────────────────
- total                 18            4,996         1,341                                                   
+ total                 18            5,080         1,349                                                   
 
  rule                                      violations    quality impact                                    
  ────────────────────────────────────────  ────────────  ──────────────────────────────────────────────────
- camel-case-properties                     3,119         ██████████████████████████████████████████████████
- description-duplication                   1,336         █████████████████████                             
- component-description                     753           ████████████                                      
- oas3-missing-example                      542           ████████                                          
- operation-description                     309           ████                                              
+ camel-case-properties                     3,190         ██████████████████████████████████████████████████
+ description-duplication                   1,344         █████████████████████                             
+ component-description                     753           ███████████                                       
+ oas3-missing-example                      549           ████████                                          
+ operation-description                     315           ████                                              
  paths-kebab-case                          196           ███                                               
  no-unnecessary-combinator                 32                                                              
  oas-schema-check                          13                                                              
  no-request-body                           11                                                              
  nullable-enum-contains-null               10                                                              
  ────────────────────────────────────────  ────────────  ──────────────────────────────────────────────────
- total                                     6,355       
+ total                                     6,447       
  ... and 9 more rules
 
  --> use the <dashboard> command to be able to navigate results interactively <--
 
  | Quality Score: 10/100 [🥵]
 
- | ✗ Failed with 18 errors, 4,996 warnings and 1,341 informs.
+ | ✗ Failed with 18 errors, 5,080 warnings and 1,349 informs.
 
  use --debug if you want to enable developer logging
 
