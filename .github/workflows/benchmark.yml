@@ -84,5 +84,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add README.md results
-          git commit -m "chore: update benchmark results"
+          git commit -m "🏁 update benchmark results"
           git push

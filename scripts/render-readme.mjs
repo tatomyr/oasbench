@@ -1,5 +1,6 @@
 // Renders results/ into README.md between the BENCHMARK markers:
-// a row per tool, a column per description, the median wall-clock time in each cell.
+// a row per tool, a column per description, the median wall-clock time in each cell,
+// and the rows sorted by the total of the medians.
 import { readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 
@@ -55,20 +56,29 @@ function markColumnCells(description) {
   }));
 }
 
-const formatCell = ({ marker, median, outputLink }) => `${marker}<br>[${median.toFixed(2)}](${outputLink})`;
+const formatTime = (seconds) => seconds.toFixed(1);
+const formatCell = ({ marker, median, outputLink }) => `${marker}<br>[${formatTime(median)}](${outputLink})`;
 
 const columns = descriptions.map(markColumnCells);
 const toolRows = tools.map((tool, index) => {
   const cells = columns.map((column) => column[index]);
-  const countMarkers = (marker) => cells.filter((cell) => cell.marker === marker).length;
-  return { tool, cells, deaths: countMarkers('☠️'), wins: countMarkers('🐎'), losses: countMarkers('🐌') };
+  let total = 0;
+  for (const { median } of cells) total += median;
+  return { tool, cells, total };
 });
-// Fewer ☠️ first, then fewer 🐌, then more 🐎.
-toolRows.sort((left, right) => left.deaths - right.deaths || left.losses - right.losses || right.wins - left.wins);
+toolRows.sort((left, right) => left.total - right.total);
 
-const header = ['Median lint time, s', ...descriptions.map((description) => `${description.name}<br><small>${description.operations} ops<br>${description.size}</small>`)];
-const alignment = ['---', ...descriptions.map(() => ':---:')];
-const rows = toolRows.map(({ tool, cells }) => [`**${tool}**<br><small>v${toolVersions[tool]}</small>`, ...cells.map(formatCell)]);
+const header = [
+  'Median lint time, s',
+  ...descriptions.map((description) => `${description.name}<br><small>${description.operations} ops<br>${description.size}</small>`),
+  'Total',
+];
+const alignment = ['---', ...descriptions.map(() => ':---:'), ':---:'];
+const rows = toolRows.map(({ tool, cells, total }) => [
+  `**${tool}**<br><small>v${toolVersions[tool]}</small>`,
+  ...cells.map(formatCell),
+  `**${formatTime(total)}**`,
+]);
 const table = [header, alignment, ...rows].map((cells) => `| ${cells.join(' | ')} |`).join('\n');
 
 const [runUrl, runDate] = readResult('run.txt').trim().split('\n');
