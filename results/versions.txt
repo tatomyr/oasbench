@@ -1,6 +1,6 @@
-redocly 0.0.0-snapshot.1797434596
-redocly-latest 2.94.1
+redocly 0.0.0-snapshot.1797510526
+redocly-latest 2.95.1
 scalar 2.29.0
-speakeasy 1.814.5
+speakeasy 1.814.6
 spectral 6.17.1
 vacuum 0.43.2

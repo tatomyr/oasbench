@@ -1,6 +1,6 @@
 Linting OpenAPI document...
                            
-Lint report written to: /home/runner/.speakeasy/temp/lint-report-51e0bedbb47e206e30427cdf754c59da-1979058670.html
+Lint report written to: /home/runner/.speakeasy/temp/lint-report-686f7fe5412434a59ed7f48fb0573ade-4231524181.html
 INFO    validation hint: [line 1:1] generator-retries - retries should be configured - consider adding x-speakeasy-retries[0m extension globally or per-operation
 INFO    validation hint: [line 2014:7] generator-pagination - pagination might be supported by this operation - consider adding x-speakeasy-pagination[0m extension
 INFO    validation hint: [line 4302:7] generator-pagination - pagination might be supported by this operation - consider adding x-speakeasy-pagination[0m extension
