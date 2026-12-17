@@ -6,41 +6,41 @@
   ╚████╔╝ ██║  ██║╚██████╗╚██████╔╝╚██████╔╝██║ ╚═╝ ██║ 《《─═─═──* · · ˙
    ╚═══╝  ╚═╝  ╚═╝ ╚═════╝ ╚═════╝  ╚═════╝ ╚═╝     ╚═╝ 《───═─═─· ··* ˙˙ ˙
 
- version: 0.43.0 | compiled: Wed, 25 Nov 2026 14:58:34 UTC
+ version: 0.43.2 | compiled: Tue, 15 Dec 2026 02:34:13 UTC
  https://quobix.com/vacuum/ | https://github.com/daveshanley/vacuum
 
  vacuuming file 'openapi/github.yaml' against 58 rules: https://quobix.com/vacuum/rulesets/recommended
 
  category              ✗ errors      ▲ warnings    ● info                                                  
  ────────────────────  ────────────  ────────────  ────────────────────────────────────────────────────────
- Operations            2             113           0                                                       
- Schemas               2             23,896        88                                                      
- Descriptions          0             1,363         11,665                                                  
- Examples              0             1,384         0                                                       
+ Operations            2             116           0                                                       
+ Schemas               3             23,928        88                                                      
+ Descriptions          0             1,372         11,707                                                  
+ Examples              0             1,405         0                                                       
  ────────────────────  ────────────  ────────────  ────────────────────────────────────────────────────────
- total                 4             26,756        11,753                                                  
+ total                 5             26,821        11,795                                                  
 
  rule                                      violations    quality impact                                    
  ────────────────────────────────────────  ────────────  ──────────────────────────────────────────────────
- camel-case-properties                     23,506        ██████████████████████████████████████████████████
- description-duplication                   11,665        ████████████████████████                          
- oas3-missing-example                      1,110         ██                                                
- component-description                     963           ██                                                
- operation-description                     349                                                             
+ camel-case-properties                     23,537        ██████████████████████████████████████████████████
+ description-duplication                   11,707        ████████████████████████                          
+ oas3-missing-example                      1,131         ██                                                
+ component-description                     965           ██                                                
+ operation-description                     356                                                             
  oas3-unused-component                     304                                                             
  oas3-valid-schema-example                 274                                                             
+ paths-kebab-case                          88                                                              
  oas-missing-type                          88                                                              
- paths-kebab-case                          86                                                              
- nullable-enum-contains-null               74                                                              
+ nullable-enum-contains-null               75                                                              
  ────────────────────────────────────────  ────────────  ──────────────────────────────────────────────────
- total                                     38,513      
- ... and 6 more rules
+ total                                     38,621      
+ ... and 7 more rules
 
  --> use the <dashboard> command to be able to navigate results interactively <--
 
  | Quality Score: 10/100 [🥵]
 
- | ✗ Failed with 4 errors, 26,756 warnings and 11,753 informs.
+ | ✗ Failed with 5 errors, 26,821 warnings and 11,795 informs.
 
  use --debug if you want to enable developer logging
 

@@ -6,7 +6,7 @@
   ╚████╔╝ ██║  ██║╚██████╗╚██████╔╝╚██████╔╝██║ ╚═╝ ██║ 《《─═─═──* · · ˙
    ╚═══╝  ╚═╝  ╚═╝ ╚═════╝ ╚═════╝  ╚═════╝ ╚═╝     ╚═╝ 《───═─═─· ··* ˙˙ ˙
 
- version: 0.43.0 | compiled: Wed, 25 Nov 2026 14:58:34 UTC
+ version: 0.43.2 | compiled: Tue, 15 Dec 2026 02:34:13 UTC
  https://quobix.com/vacuum/ | https://github.com/daveshanley/vacuum
 
  vacuuming file 'openapi/digitalocean.yaml' against 58 rules: https://quobix.com/vacuum/rulesets/recommended
@@ -15,34 +15,34 @@
  ────────────────────  ────────────  ────────────  ────────────────────────────────────────────────────────
  Contract Information  1             0             0                                                       
  Operations            0             217           0                                                       
- Schemas               13            3,249         5                                                       
+ Schemas               13            3,284         5                                                       
  Validation            4             0             0                                                       
- Descriptions          0             1,074         1,349                                                   
- Examples              0             554           0                                                       
+ Descriptions          0             1,077         1,358                                                   
+ Examples              0             557           0                                                       
  ────────────────────  ────────────  ────────────  ────────────────────────────────────────────────────────
- total                 18            5,094         1,354                                                   
+ total                 18            5,135         1,363                                                   
 
  rule                                      violations    quality impact                                    
  ────────────────────────────────────────  ────────────  ──────────────────────────────────────────────────
- camel-case-properties                     3,201         ██████████████████████████████████████████████████
- description-duplication                   1,349         █████████████████████                             
+ camel-case-properties                     3,236         ██████████████████████████████████████████████████
+ description-duplication                   1,358         ████████████████████                              
  component-description                     755           ███████████                                       
- oas3-missing-example                      549           ████████                                          
- operation-description                     316           ████                                              
+ oas3-missing-example                      552           ████████                                          
+ operation-description                     319           ████                                              
  paths-kebab-case                          196           ███                                               
  no-unnecessary-combinator                 32                                                              
  oas-schema-check                          13                                                              
  no-request-body                           11                                                              
  nullable-enum-contains-null               10                                                              
  ────────────────────────────────────────  ────────────  ──────────────────────────────────────────────────
- total                                     6,466       
+ total                                     6,516       
  ... and 9 more rules
 
  --> use the <dashboard> command to be able to navigate results interactively <--
 
  | Quality Score: 10/100 [🥵]
 
- | ✗ Failed with 18 errors, 5,094 warnings and 1,354 informs.
+ | ✗ Failed with 18 errors, 5,135 warnings and 1,363 informs.
 
  use --debug if you want to enable developer logging
 

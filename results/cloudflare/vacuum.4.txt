@@ -6,43 +6,43 @@
   ╚████╔╝ ██║  ██║╚██████╗╚██████╔╝╚██████╔╝██║ ╚═╝ ██║ 《《─═─═──* · · ˙
    ╚═══╝  ╚═╝  ╚═╝ ╚═════╝ ╚═════╝  ╚═════╝ ╚═╝     ╚═╝ 《───═─═─· ··* ˙˙ ˙
 
- version: 0.43.0 | compiled: Wed, 25 Nov 2026 14:58:34 UTC
+ version: 0.43.2 | compiled: Tue, 15 Dec 2026 02:34:13 UTC
  https://quobix.com/vacuum/ | https://github.com/daveshanley/vacuum
 
  vacuuming file 'openapi/cloudflare.yaml' against 58 rules: https://quobix.com/vacuum/rulesets/recommended
 
  category              ✗ errors      ▲ warnings    ● info                                                  
  ────────────────────  ────────────  ────────────  ────────────────────────────────────────────────────────
- Operations            0             831           0                                                       
- Tags                  0             4,020         0                                                       
- Schemas               201           13,550        25                                                      
- Descriptions          0             10,930        24,532                                                  
+ Operations            0             847           0                                                       
+ Tags                  0             4,125         0                                                       
+ Schemas               180           13,825        25                                                      
+ Descriptions          0             11,084        26,959                                                  
  Security              4             0             0                                                       
- Examples              0             15,004        0                                                       
+ Examples              0             15,302        0                                                       
  ────────────────────  ────────────  ────────────  ────────────────────────────────────────────────────────
- total                 205           44,335        24,557                                                  
+ total                 184           45,183        26,984                                                  
 
  rule                                      violations    quality impact                                    
  ────────────────────────────────────────  ────────────  ──────────────────────────────────────────────────
- description-duplication                   24,532        ██████████████████████████████████████████████████
- camel-case-properties                     13,006        ██████████████████████████                        
- oas3-missing-example                      12,713        █████████████████████████                         
- oas3-parameter-description                5,703         ███████████                                       
- operation-tag-defined                     4,020         ████████                                          
- component-description                     3,925         ███████                                           
- oas3-valid-schema-example                 2,291         ████                                              
- operation-description                     1,302         ██                                                
- paths-kebab-case                          755           █                                                 
- no-unnecessary-combinator                 371                                                             
+ description-duplication                   26,959        ██████████████████████████████████████████████████
+ oas3-missing-example                      13,303        ████████████████████████                          
+ camel-case-properties                     13,265        ████████████████████████                          
+ oas3-parameter-description                5,830         ██████████                                        
+ operation-tag-defined                     4,125         ███████                                           
+ component-description                     3,911         ███████                                           
+ oas3-valid-schema-example                 1,999         ███                                               
+ operation-description                     1,343         ██                                                
+ paths-kebab-case                          771           █                                                 
+ no-unnecessary-combinator                 387                                                             
  ────────────────────────────────────────  ────────────  ──────────────────────────────────────────────────
- total                                     69,097      
+ total                                     72,351      
  ... and 11 more rules
 
  --> use the <dashboard> command to be able to navigate results interactively <--
 
  | Quality Score: 10/100 [🥵]
 
- | ✗ Failed with 205 errors, 44,335 warnings and 24,557 informs.
+ | ✗ Failed with 184 errors, 45,183 warnings and 26,984 informs.
 
  use --debug if you want to enable developer logging
 

@@ -6,7 +6,7 @@
   ╚████╔╝ ██║  ██║╚██████╗╚██████╔╝╚██████╔╝██║ ╚═╝ ██║ 《《─═─═──* · · ˙
    ╚═══╝  ╚═╝  ╚═╝ ╚═════╝ ╚═════╝  ╚═════╝ ╚═╝     ╚═╝ 《───═─═─· ··* ˙˙ ˙
 
- version: 0.43.0 | compiled: Wed, 25 Nov 2026 14:58:34 UTC
+ version: 0.43.2 | compiled: Tue, 15 Dec 2026 02:34:13 UTC
  https://quobix.com/vacuum/ | https://github.com/daveshanley/vacuum
 
  vacuuming file 'openapi/azure.yaml' against 58 rules: https://quobix.com/vacuum/rulesets/recommended
