@@ -29,8 +29,8 @@
  operation-description                     356                                                             
  oas3-unused-component                     305                                                             
  oas3-valid-schema-example                 274                                                             
- oas-missing-type                          88                                                              
  paths-kebab-case                          88                                                              
+ oas-missing-type                          88                                                              
  nullable-enum-contains-null               75                                                              
  ────────────────────────────────────────  ────────────  ──────────────────────────────────────────────────
  total                                     38,630      

@@ -1,8 +1,8 @@
 
 <--- Last few GCs --->
 
-[4588:0xfb84000]    35133 ms: Scavenge (interleaved) 4070.5 (4090.6) -> 4055.8 (4091.1) MB, pooled: 0 MB, 5.49 / 0.00 ms  (average mu = 0.298, current mu = 0.266) allocation failure; 
-[4588:0xfb84000]    36062 ms: Mark-Compact (reduce) 4056.1 (4091.1) -> 4055.4 (4060.8) MB, pooled: 0 MB, 794.76 / 0.00 ms  (+ 16.0 ms in 4 steps since start of marking, biggest step 5.0 ms, walltime since start of marking 814 ms) (average mu = 0.281, curr
+[4572:0x322a9000]    45919 ms: Scavenge 4059.3 (4079.3) -> 4045.2 (4112.3) MB, pooled: 0 MB, 4.57 / 0.00 ms  (average mu = 0.269, current mu = 0.219) allocation failure; 
+[4572:0x322a9000]    47216 ms: Mark-Compact (reduce) 4045.5 (4112.3) -> 4044.2 (4049.6) MB, pooled: 0 MB, 1273.39 / 0.00 ms  (+ 18.4 ms in 5 steps since start of marking, biggest step 5.0 ms, walltime since start of marking 1297 ms) (average mu = 0.255, c
 FATAL ERROR: Ineffective mark-compacts near heap limit Allocation failed - JavaScript heap out of memory
 ----- Native stack trace -----
 

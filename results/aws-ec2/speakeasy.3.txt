@@ -1,6 +1,6 @@
 Linting OpenAPI document...
                            
-Lint report written to: /home/runner/.speakeasy/temp/lint-report-1535f09ad5e8d36cdd385ca4e47e4952-3572370998.html
+Lint report written to: /home/runner/.speakeasy/temp/lint-report-9a642f8a9d500ebe12d66159cd7a2d16-2097822566.html
 INFO    validation hint: [line 1:1] generator-retries - retries should be configured - consider adding x-speakeasy-retries[0m extension globally or per-operation
 INFO    validation hint: [line 130:9] generator-missing-error-response - an error response should be defined for all operations
 INFO    validation hint: [line 135:17] generator-missing-examples - missing example for responses[0m. Consider adding an example
