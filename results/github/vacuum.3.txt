@@ -15,32 +15,32 @@
  ────────────────────  ────────────  ────────────  ────────────────────────────────────────────────────────
  Operations            2             116           0                                                       
  Schemas               3             23,936        88                                                      
- Descriptions          0             1,373         11,709                                                  
+ Descriptions          0             1,373         11,707                                                  
  Examples              0             1,405         0                                                       
  ────────────────────  ────────────  ────────────  ────────────────────────────────────────────────────────
- total                 5             26,830        11,797                                                  
+ total                 5             26,830        11,795                                                  
 
  rule                                      violations    quality impact                                    
  ────────────────────────────────────────  ────────────  ──────────────────────────────────────────────────
  camel-case-properties                     23,544        ██████████████████████████████████████████████████
- description-duplication                   11,709        ████████████████████████                          
+ description-duplication                   11,707        ████████████████████████                          
  oas3-missing-example                      1,131         ██                                                
  component-description                     966           ██                                                
  operation-description                     356                                                             
  oas3-unused-component                     305                                                             
  oas3-valid-schema-example                 274                                                             
- oas-missing-type                          88                                                              
  paths-kebab-case                          88                                                              
+ oas-missing-type                          88                                                              
  nullable-enum-contains-null               75                                                              
  ────────────────────────────────────────  ────────────  ──────────────────────────────────────────────────
- total                                     38,632      
+ total                                     38,630      
  ... and 7 more rules
 
  --> use the <dashboard> command to be able to navigate results interactively <--
 
  | Quality Score: 10/100 [🥵]
 
- | ✗ Failed with 5 errors, 26,830 warnings and 11,797 informs.
+ | ✗ Failed with 5 errors, 26,830 warnings and 11,795 informs.
 
  use --debug if you want to enable developer logging
 
