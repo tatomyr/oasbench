@@ -1,4 +1,4 @@
-redocly 0.0.0-snapshot.1797599991
+redocly 0.0.0-snapshot.1797611221
 redocly-latest 2.97.0
 scalar 2.29.0
 speakeasy 1.814.6
